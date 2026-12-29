@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+body { background: #f6f7fb; color: #141827; font-family: ui-sans-system, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.card { background: white; border: 1px solid #e3e6f0; border-radius: 16px; box-shadow: 0 1px 3px rgb(20 24 39 / 0.05); }
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; padding: 10px 18px; font-weight: 600; font-size: 14px; transition: background .15s; }
+.btn-primary { background: #4338ca; color: white; } .btn-primary:hover { background: #3730a3; }
+.btn-ghost { background: white; border: 1px solid #d5d9e8; color: #141827; } .btn-ghost:hover { background: #eef0f8; }
+.chip { display: inline-flex; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; }
+input[type="url"], input[type="text"] { border: 1px solid #d5d9e8; border-radius: 10px; padding: 10px 14px; width: 100%; background: white; }
+pre { overflow-x: auto; }
